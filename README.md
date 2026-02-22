@@ -1,8 +1,8 @@
-# 🏧 ATM Interface – Java Project
+ATM Interface – Java Project
 
 This project is a console-based ATM Interface application developed using Java as part of my internship task at Oasis Infobyte.
 
-## 📌 Project Description
+Project Description
 
 The ATM Interface simulates basic banking operations such as deposit, withdrawal, fund transfer, and transaction history management. It provides a simple command-line interface for users to interact with the system.
 
